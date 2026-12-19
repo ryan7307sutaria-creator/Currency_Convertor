@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Currency Convertor</title>
+</head>
+<body>
+  <main>
+    <h1>Currency Convertor</h1>
+    <div>
+      <fieldset>
+        <legend>Convert This</legend>
+        <div>
+          <select id="from-currency" aria-label="Source currency">
+            <option value="" selected disabled>Currency</option>
+            <option value="USD">USD - US Dollar ($)</option>
+            <option value="INR">INR - Indian Rupee (₹)</option>
+            <option value="EUR">EUR - Euro (€)</option>
+            <option value="GBP">GBP - British Pound (£)</option>
+            <option value="JPY">JPY - Japanese Yen (¥)</option>
+            <option value="CNY">CNY - Chinese Yuan (CN¥)</option>
+            <option value="AUD">AUD - Australian Dollar (A$)</option>
+            <option value="CAD">CAD - Canadian Dollar (C$)</option>
+            <option value="CHF">CHF - Swiss Franc (Fr.)</option>
+            <option value="SGD">SGD - Singapore Dollar (S$)</option>
+          </select>
+          <label for="from-amount">Amount</label>
+          <input id="from-amount" type="number" min="0" step="any" inputmode="decimal">
+          <button type="button" id="convert">Enter</button>
+        </div>
+      </fieldset>
+
+      <span>to</span>
+
+      <fieldset>
+        <legend>This</legend>
+        <div>
+          <select id="to-currency" aria-label="Target currency">
+            <option value="" selected disabled>Currency</option>
+            <option value="USD">USD - US Dollar ($)</option>
+            <option value="INR">INR - Indian Rupee (₹)</option>
+            <option value="EUR">EUR - Euro (€)</option>
+            <option value="GBP">GBP - British Pound (£)</option>
+            <option value="JPY">JPY - Japanese Yen (¥)</option>
+            <option value="CNY">CNY - Chinese Yuan (CN¥)</option>
+            <option value="AUD">AUD - Australian Dollar (A$)</option>
+            <option value="CAD">CAD - Canadian Dollar (C$)</option>
+            <option value="CHF">CHF - Swiss Franc (Fr.)</option>
+            <option value="SGD">SGD - Singapore Dollar (S$)</option>
+          </select>
+          <label for="to-amount">Amount</label>
+          <input id="to-amount" type="text" readonly>
+        </div>
+      </fieldset>
+    </div>
+
+    <section>
+      <h2 id="chart-heading">Chart</h2>
+      <canvas id="chart" aria-labelledby="chart-heading"></canvas>
+    </section>
+  </main>
+</body>
+</html>
