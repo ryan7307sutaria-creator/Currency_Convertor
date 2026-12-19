@@ -4,15 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Currency Convertor</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
     <h1>Currency Convertor</h1>
-    <div>
-      <fieldset>
+    <div class="conversion">
+      <fieldset class="panel">
         <legend>Convert This</legend>
         <div>
-          <select id="from-currency" aria-label="Source currency">
+          <select class="control" id="from-currency" aria-label="Source currency">
             <option value="" selected disabled>Currency</option>
             <option value="USD">USD - US Dollar ($)</option>
             <option value="INR">INR - Indian Rupee (₹)</option>
@@ -26,17 +27,17 @@
             <option value="SGD">SGD - Singapore Dollar (S$)</option>
           </select>
           <label for="from-amount">Amount</label>
-          <input id="from-amount" type="number" min="0" step="any" inputmode="decimal">
-          <button type="button" id="convert">Enter</button>
+          <input class="control" id="from-amount" type="number" min="0" step="any" inputmode="decimal">
+          <button class="control" type="button" id="convert">Enter</button>
         </div>
       </fieldset>
 
       <span>to</span>
 
-      <fieldset>
+      <fieldset class="panel">
         <legend>This</legend>
         <div>
-          <select id="to-currency" aria-label="Target currency">
+          <select class="control" id="to-currency" aria-label="Target currency">
             <option value="" selected disabled>Currency</option>
             <option value="USD">USD - US Dollar ($)</option>
             <option value="INR">INR - Indian Rupee (₹)</option>
@@ -50,14 +51,14 @@
             <option value="SGD">SGD - Singapore Dollar (S$)</option>
           </select>
           <label for="to-amount">Amount</label>
-          <input id="to-amount" type="text" readonly>
+          <input class="control" id="to-amount" type="text" readonly>
         </div>
       </fieldset>
     </div>
 
     <section>
       <h2 id="chart-heading">Chart</h2>
-      <canvas id="chart" aria-labelledby="chart-heading"></canvas>
+      <canvas class="panel" id="chart" aria-labelledby="chart-heading"></canvas>
     </section>
   </main>
 </body>
